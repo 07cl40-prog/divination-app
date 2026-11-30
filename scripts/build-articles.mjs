@@ -353,14 +353,37 @@ function main() {
     console.log(`[articles] ${lang}: ${articles[lang].length} posts -> ${outDir}`);
   }
 
-  const urls = [`${SITE}/`];
+  const entries = [
+    {
+      loc: `${SITE}/`,
+      alt: [['zh-HK', `${SITE}/`], ['en', `${SITE}/en/`], ['x-default', `${SITE}/en/`]],
+    },
+    {
+      loc: `${SITE}/en/`,
+      alt: [['en', `${SITE}/en/`], ['zh-HK', `${SITE}/`], ['x-default', `${SITE}/en/`]],
+    },
+  ];
   for (const lang of Object.keys(LANGS)) {
-    urls.push(`${SITE}/${lang}/blog/`);
-    articles[lang].forEach(a => urls.push(`${SITE}/${lang}/blog/${a.slug}.html`));
+    const other = lang === 'zh' ? 'en' : 'zh';
+    const blogUrl = `${SITE}/${lang}/blog/`;
+    const otherBlog = `${SITE}/${other}/blog/`;
+    entries.push({
+      loc: blogUrl,
+      alt: [[LANGS[lang].code, blogUrl], [LANGS[other].code, otherBlog], ['x-default', blogUrl]],
+    });
+    articles[lang].forEach(a => {
+      const loc = `${blogUrl}${a.slug}.html`;
+      const altLoc = `${otherBlog}${a.slug}.html`;
+      entries.push({
+        loc,
+        alt: [[LANGS[lang].code, loc], [LANGS[other].code, altLoc], ['x-default', loc]],
+      });
+    });
   }
+  const urls = entries.map(e => e.loc);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${entries.map(e => `  <url>\n    <loc>${e.loc}</loc>\n${e.alt.map(([h, href]) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${href}"/>`).join('\n')}\n  </url>`).join('\n')}
 </urlset>`;
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap, 'utf8');
 

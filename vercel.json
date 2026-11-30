@@ -3,9 +3,12 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "framework": null,
+  "redirects": [
+    { "source": "/en", "destination": "/en/", "permanent": true }
+  ],
   "rewrites": [
     {
-      "source": "/((?!api/|zh/blog/|en/blog/|sitemap.xml|robots.txt|google[0-9a-f]+\\.html).*)",
+      "source": "/((?!api/|zh/blog/|en/|sitemap.xml|robots.txt|google[0-9a-f]+\\.html).*)",
       "destination": "/index.html"
     }
   ],

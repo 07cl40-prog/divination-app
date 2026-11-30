@@ -1,7 +1,7 @@
-import React, { useState, useEffect, useCallback, useMemo, createContext, useContext } from 'react';
+import React, { useState, useEffect, useCallback, useMemo, useRef, createContext, useContext } from 'react';
 import { ShoppingBag, Menu, X, ChevronRight, Star, Heart, Truck, ShieldCheck, RefreshCw, Globe, ArrowRight, CheckCircle, Mail, MapPin, Clock, Sparkles, Send, Minus, Plus, CreditCard, Loader, Award, Users, Globe2, BookOpen, Play } from 'lucide-react';
 import AdminPanel from './admin/AdminPanel';
-import { makeT, PRODUCT_EN, JOURNAL_EN } from './i18n';
+import { makeT, PRODUCT_EN, JOURNAL_EN } from './i18n.mjs';
 
 // ---------- 語言切換 ----------
 const LANG_KEY = 'caishen_lang';
@@ -1185,9 +1185,13 @@ function CartSidebar({ items, onClose, onRemove, onUpdateQty, onCheckout, total 
 }
 
 export default function App() {
-  const [currentPage, setCurrentPage] = useState('home');
+  const [currentPage, setCurrentPage] = useState(() => {
+    const hash = window.location.hash.replace('#', '');
+    return ['shop', 'story', 'contact'].includes(hash) ? hash : 'home';
+  });
   const [showCart, setShowCart] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
+  const initialHash = useRef(window.location.hash);
   const [lang, setLang] = useState(readInitialLang);
   const t = useMemo(() => makeT(lang), [lang]);
   const { items, addItem, removeItem, updateQty, clearCart, total } = useCart();
@@ -1210,7 +1214,10 @@ export default function App() {
   const handleViewProduct = (product) => { setSelectedProduct(product); };
   const handleCloseModal = () => setSelectedProduct(null);
   const handleAddToCart = (product, qty = 1) => { addItem(product, qty); setShowCart(true); handleCloseModal(); };
-  useEffect(() => { window.scrollTo(0, 0); }, [currentPage]);
+  useEffect(() => {
+    if (initialHash.current) { initialHash.current = ''; return; }
+    window.scrollTo(0, 0);
+  }, [currentPage]);
   useEffect(() => {
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
     try { localStorage.setItem(LANG_KEY, lang); } catch { /* ignore */ }
