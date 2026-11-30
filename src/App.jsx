@@ -138,6 +138,8 @@ function Navbar({ currentPage, setCurrentPage, cartCount, setShowCart }) {
     { key: 'story', label: '品牌故事', labelEn: 'Story' },
     { key: 'contact', label: '聯絡我們', labelEn: 'Contact' },
   ];
+  const isEn = typeof window !== 'undefined' && /^\/en\//.test(window.location.pathname);
+  const blogUrl = isEn ? '/en/blog/' : '/zh/blog/';
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-500 ${scrolled ? 'bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#EAE3D8] shadow-[0_2px_12px_rgba(43,32,32,0.05)]' : 'bg-[#FDFBF7]/80 backdrop-blur-sm'}`}>
@@ -158,6 +160,11 @@ function Navbar({ currentPage, setCurrentPage, cartCount, setShowCart }) {
                 {item.label}
               </button>
             ))}
+            <a href={blogUrl}
+              className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 flex flex-col items-center ${'text-[#6B5D52] hover:text-[#8C2C2C] hover:bg-[#F5EFE3]'}`}>
+              <span className="block text-[10px] opacity-50 tracking-wider uppercase">Journal</span>
+              非遺文化誌
+            </a>
           </div>
           <div className="flex items-center gap-3">
             <button onClick={() => setShowCart(true)} className="relative w-10 h-10 rounded-xl bg-white hover:bg-[#F5EFE3] border border-[#EAE3D8] flex items-center justify-center text-[#2B2020] hover:text-[#8C2C2C] transition-all">
@@ -184,6 +191,14 @@ function Navbar({ currentPage, setCurrentPage, cartCount, setShowCart }) {
                 <ChevronRight size={16} className="text-[#C9A961] shrink-0" />
               </button>
             ))}
+            <a href={blogUrl}
+              className="w-full text-left px-4 py-3.5 rounded-xl flex items-center justify-between transition-all text-[#6B5D52] border border-transparent">
+              <span>
+                <span className="block text-[10px] opacity-50 uppercase tracking-wider">Journal</span>
+                <span className="font-serif-cn font-semibold text-sm">非遺文化誌</span>
+              </span>
+              <ChevronRight size={16} className="text-[#C9A961] shrink-0" />
+            </a>
           </div>
           <div className="mx-5 mb-5 pt-4 border-t border-[#C9A961]/30 flex items-center justify-center gap-2">
             <span className="w-6 h-px bg-[#C9A961]/60"></span>
@@ -388,6 +403,36 @@ function HeritageSection({ setCurrentPage }) {
             <span className="mx-2 text-[#C9A961]">·</span>
             香港教育大學文化傳承教育及管理碩士課程師生團隊支持
           </p>
+        </div>
+
+        {/* 文化誌文章预览 — SEO 内链入口 */}
+        <div className="mt-12 md:mt-16 pt-10 md:pt-14 border-t border-[#EAE3D8]">
+          <div className="flex items-end justify-between mb-7">
+            <div>
+              <div className="text-[#A98B4F] text-[11px] tracking-[0.3em] uppercase mb-2">From the journal</div>
+              <h3 className="font-serif-cn text-2xl md:text-3xl font-bold text-[#2B2020]">非遺文化誌</h3>
+            </div>
+            <a href="/zh/blog/" className="hidden sm:inline-flex items-center gap-2 text-[#8C2C2C] hover:text-[#7A2525] text-sm font-medium">
+              全部文章 <ArrowRight size={15} />
+            </a>
+          </div>
+          <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
+            {[
+              { slug: 'wong-tai-sin-divination', cat: '非遺文化', title: '黃大仙求籤：香港人「有求必應」的日常信仰', date: '2026.11.28' },
+              { slug: 'tai-hang-fire-dragon', cat: '非遺文化', title: '大坑舞火龍：火光裡的社區記憶', date: '2026.11.20' },
+              { slug: 'ai-divination-explained', cat: '產品與文化', title: 'AI 求籤是什麼？傳統信俗的當代轉譯', date: '2026.11.15' },
+            ].map(a => (
+              <a key={a.slug} href={`/zh/blog/${a.slug}.html`} className="group bg-[#FDFBF7] border border-[#EAE3D8] rounded-xl p-5 hover:border-[#C9A961]/70 hover:shadow-[0_8px_24px_rgba(201,169,97,0.12)] transition-all">
+                <div className="text-[#A98B4F] text-[10px] tracking-[0.2em] uppercase mb-2">{a.cat}</div>
+                <h4 className="font-serif-cn text-base font-semibold text-[#2B2020] leading-6 mb-3 group-hover:text-[#8C2C2C] transition-colors">{a.title}</h4>
+                <div className="text-[#9A8B7E] text-xs flex items-center justify-between">
+                  <span>{a.date}</span>
+                  <ArrowRight size={13} className="text-[#C9A961] group-hover:translate-x-1 transition-transform" />
+                </div>
+              </a>
+            ))}
+          </div>
+          <a href="/zh/blog/" className="sm:hidden mt-5 inline-flex items-center gap-2 text-[#8C2C2C] text-sm font-medium">全部文章 <ArrowRight size={15} /></a>
         </div>
       </div>
     </section>
@@ -933,6 +978,7 @@ function Footer({ setCurrentPage }) {
               ].map(({ label, key }) => (
                 <button key={key} onClick={() => setCurrentPage(key)} className="block text-[#FDFBF7]/60 hover:text-[#C9A961] text-sm transition-colors">{label}</button>
               ))}
+              <a href="/zh/blog/" className="block text-[#C9A961] hover:text-[#FDFBF7] text-sm transition-colors">非遺文化誌 →</a>
             </div>
           </div>
           <div>
