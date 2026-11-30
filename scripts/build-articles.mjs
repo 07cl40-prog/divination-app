@@ -141,6 +141,10 @@ header{background:var(--cream);border-bottom:1px solid var(--line);position:stic
 .navlinks a:hover{color:var(--red)}
 .navlinks .cta{background:var(--red);color:var(--cream);padding:9px 16px;border-radius:10px}
 .navlinks .cta:hover{color:var(--cream);background:#7A2525}
+.langtoggle{display:inline-flex;align-items:center;height:36px;border:1px solid rgba(201,169,97,.65);border-radius:10px;overflow:hidden;background:#fff}
+.langtoggle span{padding:0 9px;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--muted)}
+.langtoggle span.on{background:var(--red);color:var(--cream)}
+.langtoggle i{width:1px;height:14px;background:var(--gold);display:block}
 .hero{padding:64px 0 46px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
 h1{font-family:'Noto Serif TC','Playfair Display',serif;font-size:34px;line-height:1.35;font-weight:500;margin-bottom:14px;color:var(--ink)}
@@ -179,7 +183,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;background:#F7F1E7;font-s
 .card h3{font-family:'Noto Serif TC',serif;font-size:19px;font-weight:500;margin:12px 0 10px;line-height:1.5}
 .card p{font-size:13px;color:var(--muted);line-height:1.7}
 .card .date{font-size:11px;color:#A99A8C;margin-top:16px}
-@media(max-width:820px){.layout{grid-template-columns:1fr;gap:30px}.toc{display:none}.navlinks a:not(.cta){display:none}h1{font-size:27px}.hero{padding:44px 0 32px}}
+@media(max-width:820px){.layout{grid-template-columns:1fr;gap:30px}.toc{display:none}.navlinks a:not(.cta):not(.langtoggle){display:none}h1{font-size:27px}.hero{padding:44px 0 32px}}
 `;
 
 function pageHead({ title, description, lang, canonical, ogType = 'article', jsonLd, slug }) {
@@ -210,17 +214,20 @@ function pageHead({ title, description, lang, canonical, ogType = 'article', jso
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`;
 }
 
-function header(lang, active) {
+function header(lang, active, altUrl) {
   const l = LANGS[lang];
   const home = SITE + '/';
   const blog = `${SITE}/${lang}/blog/`;
   const shop = `${SITE}/#shop`;
+  const switchUrl = altUrl || `${SITE}/${lang === 'zh' ? 'en' : 'zh'}/blog/`;
+  const toggle = `<a class="langtoggle" href="${switchUrl}" aria-label="${lang === 'zh' ? 'Switch to English' : '切換為繁體中文'}" title="${lang === 'zh' ? 'Switch to English' : '切換為繁體中文'}"><span class="${lang === 'zh' ? 'on' : ''}">繁</span><i></i><span class="${lang === 'en' ? 'on' : ''}">EN</span></a>`;
   return `<header><div class="wrap hd">
 <a class="brand" href="${home}"><div class="seal">財</div><div><b>${l.siteName}</b><span>AI × Hong Kong heritage</span></div></a>
 <nav class="navlinks">
 <a href="${home}">${lang === 'zh' ? '首頁' : 'Home'}</a>
 <a href="${shop}">${lang === 'zh' ? '全部商品' : 'Shop'}</a>
 <a href="${blog}"${active === 'blog' ? ' style="color:var(--red)"' : ''}>${l.blogTitle}</a>
+${toggle}
 <a class="cta" href="${shop}">${lang === 'zh' ? '選購財神' : 'Get yours'}</a>
 </nav></div></header>`;
 }
@@ -236,6 +243,7 @@ function footer(lang) {
 function buildArticle(lang, article, all) {
   const l = LANGS[lang];
   const slug = article.slug;
+  const altLang = lang === 'zh' ? 'en' : 'zh';
   const canonical = `${SITE}/${lang}/blog/${slug}.html`;
   const html = markdownToHtml(article.body);
   const headings = extractHeadings(html);
@@ -264,7 +272,7 @@ function buildArticle(lang, article, all) {
 ${pageHead({ title: `${article.meta.title} | ${l.siteName}`, description: article.meta.description, lang, canonical, jsonLd, slug })}
 </head>
 <body>
-${header(lang, 'blog')}
+${header(lang, 'blog', `${SITE}/${altLang}/blog/${slug}.html`)}
 <section class="hero"><div class="wrap">
 <div class="eyebrow">${escapeHtml(article.meta.category)} · ${l.blogTitle}</div>
 <h1>${escapeHtml(article.meta.title)}</h1>
@@ -310,7 +318,7 @@ function buildIndex(lang, all) {
 ${pageHead({ title: `${l.blogTitle} | ${l.siteName}`, description: l.blogDesc, lang, canonical, ogType: 'website', jsonLd, slug: '' })}
 </head>
 <body>
-${header(lang, 'blog')}
+${header(lang, 'blog', `${SITE}/${lang === 'zh' ? 'en' : 'zh'}/blog/`)}
 <section class="hero"><div class="wrap">
 <div class="eyebrow">${l.siteName} · Journal</div>
 <h1>${l.blogTitle}</h1>
