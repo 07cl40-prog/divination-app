@@ -63,6 +63,9 @@ export const ZH_TO_EN = {
     'Tai Hang Fire Dragon: Community Memory in Flame',
   'AI 求籤是什麼？傳統信俗的當代轉譯':
     'What Is AI Divination? A Contemporary Translation of Tradition',
+  '道家財富故事': 'Daoist Wealth Stories',
+  '正財神趙公明：黑虎鐵鞭之外，「正財」二字的分量':
+    'Zhao Gongming, the Orthodox God of Wealth: What “Proper Wealth” Really Means',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -233,6 +236,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'zhao-gongming-god-of-wealth': {
+    cat: 'Daoist Wealth Stories',
+    title: 'Zhao Gongming, the Orthodox God of Wealth: What “Proper Wealth” Really Means',
+  },
   'fan-li-wealth-three-scatterings': {
     cat: 'Daoist Wealth Stories',
     title: 'Fan Li and the Three Gatherings, Three Scatterings: Wealth as Water',
