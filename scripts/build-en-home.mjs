@@ -145,6 +145,30 @@ const reviews = [
   ['James K.', 'Sydney, Australia', 'The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!'],
 ].map(([name, loc, text]) => `<div class="review"><div class="stars">★★★★★</div><p>${esc(text)}</p><b>${esc(name)}</b><small>${esc(loc)}</small></div>`).join('');
 
+// Google merchant-listing 必要欄位：shippingDetails / hasMerchantReturnPolicy / description
+const SHIP_COUNTRIES = ['US', 'GB', 'CA', 'AU', 'HK', 'SG', 'NZ', 'DE', 'FR'];
+const priceValidUntil = `${new Date().getFullYear() + 1}-12-31`;
+
+const shippingDetailsFor = (price) => ({
+  '@type': 'OfferShippingDetails',
+  shippingRate: { '@type': 'MonetaryAmount', value: price >= 39 ? 0 : 5.99, currency: 'USD' },
+  shippingDestination: SHIP_COUNTRIES.map(country => ({ '@type': 'DefinedRegion', addressCountry: country })),
+  deliveryTime: {
+    '@type': 'ShippingDeliveryTime',
+    handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 2, unitCode: 'DAY' },
+    transitTime: { '@type': 'QuantitativeValue', minValue: 5, maxValue: 14, unitCode: 'DAY' },
+  },
+});
+
+const merchantReturnPolicy = {
+  '@type': 'MerchantReturnPolicy',
+  applicableCountry: SHIP_COUNTRIES,
+  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+  merchantReturnDays: 30,
+  returnMethod: 'https://schema.org/ReturnByMail',
+  returnFees: 'https://schema.org/FreeReturn',
+};
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -173,9 +197,20 @@ const jsonLd = {
         item: {
           '@type': 'Product',
           name: p.nameEn || p.name,
+          description: (PRODUCT_EN[p.id] || {}).description || p.description,
           image: `${SITE}${p.image}`,
           brand: { '@type': 'Brand', name: 'CaiDouDou' },
-          offers: { '@type': 'Offer', price: p.price, priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+          offers: {
+            '@type': 'Offer',
+            url: `${SITE}/?lang=en#shop`,
+            itemCondition: 'https://schema.org/NewCondition',
+            availability: 'https://schema.org/InStock',
+            price: p.price,
+            priceCurrency: 'USD',
+            priceValidUntil,
+            shippingDetails: shippingDetailsFor(p.price),
+            hasMerchantReturnPolicy: merchantReturnPolicy,
+          },
         },
       })),
     },
