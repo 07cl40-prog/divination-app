@@ -470,9 +470,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'fan-li-wealth-three-scatterings', cat: t('道家財富故事'), title: t('范蠡三聚三散：道家商道裡的「財富如水」'), date: '2026.12.01' },
               { slug: 'wong-tai-sin-divination', cat: t('非遺文化'), title: t('黃大仙求籤：香港人「有求必應」的日常信仰'), date: '2026.11.28' },
               { slug: 'tai-hang-fire-dragon', cat: t('非遺文化'), title: t('大坑舞火龍：火光裡的社區記憶'), date: '2026.11.20' },
-              { slug: 'ai-divination-explained', cat: t('產品與文化'), title: t('AI 求籤是什麼？傳統信俗的當代轉譯'), date: '2026.11.15' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

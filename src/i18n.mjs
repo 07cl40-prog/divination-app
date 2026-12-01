@@ -233,6 +233,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'fan-li-wealth-three-scatterings': {
+    cat: 'Daoist Wealth Stories',
+    title: 'Fan Li and the Three Gatherings, Three Scatterings: Wealth as Water',
+  },
   'wong-tai-sin-divination': {
     cat: 'Heritage Culture',
     title: 'Wong Tai Sin Fortune Drawing: A Hong Kong Daily Faith of “Answers to Every Prayer”',
