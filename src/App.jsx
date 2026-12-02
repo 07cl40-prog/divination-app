@@ -470,9 +470,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'guan-yu-trust-wealth', cat: t('傳統財富故事'), title: t('關公信義生財：商人拜的不是招財，是一個「信」字'), date: '2026.12.02' },
               { slug: 'zhao-gongming-god-of-wealth', cat: t('道家財富故事'), title: t('正財神趙公明：黑虎鐵鞭之外，「正財」二字的分量'), date: '2026.12.01' },
               { slug: 'fan-li-wealth-three-scatterings', cat: t('道家財富故事'), title: t('范蠡三聚三散：道家商道裡的「財富如水」'), date: '2026.12.01' },
-              { slug: 'wong-tai-sin-divination', cat: t('非遺文化'), title: t('黃大仙求籤：香港人「有求必應」的日常信仰'), date: '2026.11.28' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

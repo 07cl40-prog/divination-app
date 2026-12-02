@@ -66,6 +66,9 @@ export const ZH_TO_EN = {
   '道家財富故事': 'Daoist Wealth Stories',
   '正財神趙公明：黑虎鐵鞭之外，「正財」二字的分量':
     'Zhao Gongming, the Orthodox God of Wealth: What “Proper Wealth” Really Means',
+  '傳統財富故事': 'Traditional Wealth Stories',
+  '關公信義生財：商人拜的不是招財，是一個「信」字':
+    'Guan Yu and the Wealth of Trust: Why Merchants Pray to a General',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -236,6 +239,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'guan-yu-trust-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Guan Yu and the Wealth of Trust: Why Merchants Pray to a General',
+  },
   'zhao-gongming-god-of-wealth': {
     cat: 'Daoist Wealth Stories',
     title: 'Zhao Gongming, the Orthodox God of Wealth: What “Proper Wealth” Really Means',
