@@ -4,9 +4,21 @@
   "installCommand": "npm install",
   "framework": null,
   "redirects": [
-    { "source": "/en", "destination": "/en/", "permanent": true }
+    { "source": "/en", "destination": "/en/", "permanent": true },
+    { "source": "/zh/blog/.html", "destination": "/zh/blog/", "permanent": true },
+    { "source": "/zh/blog/.html/", "destination": "/zh/blog/", "permanent": true },
+    { "source": "/en/blog/.html", "destination": "/en/blog/", "permanent": true },
+    { "source": "/en/blog/.html/", "destination": "/en/blog/", "permanent": true }
   ],
   "rewrites": [
+    {
+      "source": "/zh/blog/:slug/",
+      "destination": "/zh/blog/:slug.html"
+    },
+    {
+      "source": "/en/blog/:slug/",
+      "destination": "/en/blog/:slug.html"
+    },
     {
       "source": "/zh/blog/:slug",
       "destination": "/zh/blog/:slug.html"
