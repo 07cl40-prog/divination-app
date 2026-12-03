@@ -239,6 +239,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'shen-wansan-treasure-bowl': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Shen Wansan and the Treasure Bowl: The Bowl Holds the Gold, the Heart Holds the Wealth',
+  },
   'guan-yu-trust-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Guan Yu and the Wealth of Trust: Why Merchants Pray to a General',
