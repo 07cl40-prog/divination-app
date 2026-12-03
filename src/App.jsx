@@ -470,9 +470,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'dao-de-jing-wealth-wisdom', cat: t('傳統財富故事'), title: t('《道德經》的財富智慧：知足者富，儉故能廣'), date: '2026.12.03' },
               { slug: 'shen-wansan-treasure-bowl', cat: t('傳統財富故事'), title: t('沈萬三與聚寶盆：聚得住的是盆，守得住的是人'), date: '2026.12.03' },
               { slug: 'guan-yu-trust-wealth', cat: t('傳統財富故事'), title: t('關公信義生財：商人拜的不是招財，是一個「信」字'), date: '2026.12.02' },
-              { slug: 'zhao-gongming-god-of-wealth', cat: t('道家財富故事'), title: t('正財神趙公明：黑虎鐵鞭之外，「正財」二字的分量'), date: '2026.12.01' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

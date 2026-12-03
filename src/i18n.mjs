@@ -69,6 +69,8 @@ export const ZH_TO_EN = {
   '傳統財富故事': 'Traditional Wealth Stories',
   '關公信義生財：商人拜的不是招財，是一個「信」字':
     'Guan Yu and the Wealth of Trust: Why Merchants Pray to a General',
+  '《道德經》的財富智慧：知足者富，儉故能廣':
+    'What the Daodejing Says About Wealth: Know Enough, and You Are Rich',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -239,6 +241,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'dao-de-jing-wealth-wisdom': {
+    cat: 'Traditional Wealth Stories',
+    title: 'What the Daodejing Says About Wealth: Know Enough, and You Are Rich',
+  },
   'shen-wansan-treasure-bowl': {
     cat: 'Traditional Wealth Stories',
     title: 'Shen Wansan and the Treasure Bowl: The Bowl Holds the Gold, the Heart Holds the Wealth',
