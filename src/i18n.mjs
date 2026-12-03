@@ -71,6 +71,10 @@ export const ZH_TO_EN = {
     'Guan Yu and the Wealth of Trust: Why Merchants Pray to a General',
   '《道德經》的財富智慧：知足者富，儉故能廣':
     'What the Daodejing Says About Wealth: Know Enough, and You Are Rich',
+  '沈萬三與聚寶盆：聚得住的是盆，守得住的是人':
+    'Shen Wansan and the Treasure Bowl: The Bowl Holds the Gold, the Heart Holds the Wealth',
+  '子貢儒商：富而好禮，才是長久的生意':
+    'Zigong, the Confucian Merchant: When Wealth Learns Good Manners',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -241,6 +245,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'zigong-confucian-merchant': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Zigong, the Confucian Merchant: When Wealth Learns Good Manners',
+  },
   'dao-de-jing-wealth-wisdom': {
     cat: 'Traditional Wealth Stories',
     title: 'What the Daodejing Says About Wealth: Know Enough, and You Are Rich',
