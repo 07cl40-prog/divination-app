@@ -8,6 +8,14 @@
   ],
   "rewrites": [
     {
+      "source": "/zh/blog/:slug",
+      "destination": "/zh/blog/:slug.html"
+    },
+    {
+      "source": "/en/blog/:slug",
+      "destination": "/en/blog/:slug.html"
+    },
+    {
       "source": "/((?!api/|zh/blog/|en/|sitemap.xml|robots.txt|google[0-9a-f]+\\.html).*)",
       "destination": "/index.html"
     }

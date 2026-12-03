@@ -189,7 +189,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;background:#F7F1E7;font-s
 function pageHead({ title, description, lang, canonical, ogType = 'article', jsonLd, slug }) {
   const l = LANGS[lang];
   const alt = lang === 'zh' ? 'en' : 'zh';
-  const altUrl = `${SITE}/${alt}/blog/${slug}.html`;
+  const altUrl = slug ? `${SITE}/${alt}/blog/${slug}.html` : `${SITE}/${alt}/blog/`;
   return `<meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>${escapeHtml(title)}</title>
