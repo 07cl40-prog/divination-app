@@ -2,11 +2,9 @@
 // 路径: POST /api/create-checkout
 const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 
-// 产品映射（与前端 PRODUCTS 数组对应）
+// 产品映射（与 public/data/products.json 对应）
 const PRODUCT_MAP = {
   1: { name: 'AI财神 · 毛绒挂件款', price: 5900 },   // $59.00 (cents)
-  2: { name: 'AI财神 · 树脂摆件款', price: 7900 },   // $79.00
-  3: { name: 'AI财神 · 文曲星礼盒', price: 9900 },   // $99.00
   4: { name: 'AI财神 · 金运手办公盒', price: 12900 }, // $129.00
 };
 

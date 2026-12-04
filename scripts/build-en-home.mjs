@@ -140,7 +140,7 @@ const journalCards = journal.map(a => {
 
 const reviews = [
   ['Linda W.', 'Los Angeles, USA', 'Absolutely stunning! The AI-generated patterns are unlike anything I have seen. My office colleagues all asked where I got it.'],
-  ['Michael C.', 'London, UK', 'Fast shipping to the UK and the packaging was luxurious. The resin ornament sits proudly on my desk. Highly recommend!'],
+  ['Michael C.', 'London, UK', 'Fast shipping to the UK and the packaging was luxurious. The fortune box sits proudly on my desk. Highly recommend!'],
   ['Sophie L.', 'Toronto, Canada', 'Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations.'],
   ['James K.', 'Sydney, Australia', 'The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!'],
 ].map(([name, loc, text]) => `<div class="review"><div class="stars">★★★★★</div><p>${esc(text)}</p><b>${esc(name)}</b><small>${esc(loc)}</small></div>`).join('');
@@ -299,7 +299,7 @@ const html = `<!DOCTYPE html>
 
 <section><div class="wrap">
 <div class="center"><div class="eyebrow">The Collection</div><h2 class="serif">The CaiDouDou Collection</h2><p style="max-width:680px;margin:0 auto">Eastern aesthetics shaped by AI and Hong Kong heritage patterns — fortune made small enough to carry.</p></div>
-<div class="grid g4" style="margin-top:36px">${productCards}</div>
+<div class="grid g2" style="margin-top:36px">${productCards}</div>
 <div class="center" style="margin-top:32px"><a class="btn btn-outline" href="/?lang=en#shop">View all products →</a></div>
 </div></section>
 

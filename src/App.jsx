@@ -108,8 +108,8 @@ const useProducts = () => {
 
 const REVIEWS = [
   { name: 'Linda W.', location: 'Los Angeles, USA', text: 'Absolutely stunning! The AI-generated patterns are unlike anything I have seen. My office colleagues all asked where I got it.', rating: 5, product: '毛絨掛件款' },
-  { name: 'Michael C.', location: 'London, UK', text: 'Fast shipping to UK and the packaging was luxurious. The resin ornament sits proudly on my desk. Highly recommend!', rating: 5, product: '樹膠擺件款' },
-  { name: 'Sophie L.', location: 'Toronto, Canada', text: 'Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations.', rating: 5, product: '文曲星禮盒' },
+  { name: 'Michael C.', location: 'London, UK', text: 'Fast shipping to UK and the packaging was luxurious. The fortune box sits proudly on my desk. Highly recommend!', rating: 5, product: '金運手办公盒' },
+  { name: 'Sophie L.', location: 'Toronto, Canada', text: 'Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations.', rating: 5, product: '金運手办公盒' },
   { name: 'James K.', location: 'Sydney, Australia', text: 'The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!', rating: 5, product: '毛絨掛件款' },
 ];
 
@@ -597,7 +597,7 @@ function ProductShowcase({ setCurrentPage, products }) {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8 max-w-3xl mx-auto">
           {featured.map((raw) => {
             const p = localizedProduct(raw, lang);
             return (
@@ -736,8 +736,8 @@ function Newsletter() {
 function ShopPage({ setCurrentPage, onViewProduct, onQuickAdd, products }) {
   const { lang, t } = useLang();
   const [filter, setFilter] = useState('all');
-  const filters = ['all', '掛件', '擺件', '禮盒'];
-  const filtered = filter === 'all' ? (products || []) : (products || []).filter(p => p.name.includes(filter));
+  const filters = ['all', '掛件', '禮盒'];
+  const filtered = filter === 'all' ? (products || []) : (products || []).filter(p => (p.cats || []).includes(filter));
   return (
     <div className="pt-24 pb-16 md:pt-32 md:pb-32 bg-[#FDFBF7] min-h-screen">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
@@ -759,7 +759,7 @@ function ShopPage({ setCurrentPage, onViewProduct, onQuickAdd, products }) {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8 max-w-3xl mx-auto">
           {filtered.map(p => <ProductCard key={p.id} product={p} onView={onViewProduct} onQuickAdd={onQuickAdd} />)}
         </div>
       </div>

@@ -106,8 +106,7 @@ export const ZH_TO_EN = {
     'Eastern aesthetics shaped by AI and Hong Kong heritage patterns — fortune made small enough to carry.',
   '把福氣帶到世界各地': 'Fortune, Carried Around the World',
   '毛絨掛件款': 'Plush Keychain',
-  '樹膠擺件款': 'Resin Ornament',
-  '文曲星禮盒': 'Scholar Gift Set',
+  '金運手办公盒': 'Fortune Box',
   '加入福氣圈': 'Join the Fortune Circle',
 
   // 商店 / 商品詳情
@@ -226,20 +225,10 @@ export const PRODUCT_EN = {
     description: 'A palm-sized plush keychain with AI-generated Eastern patterns and a tassel — hang it from your phone, keys or bag. A perfect New Year gift.',
     features: ['AI-generated Eastern patterns', 'Premium plush fabric', 'Tassel cord included', 'Gift box packaging'],
   },
-  2: {
-    tag: 'New',
-    description: 'High-quality resin CaiShen ornament combining AI design with traditional gold lacquer craft — a charming piece for home or office.',
-    features: ['Hand-cast resin', 'Gold lacquer AI pattern', 'Moisture-resistant', 'Display stand included'],
-  },
-  3: {
-    tag: 'Limited',
-    description: 'CaiShen and the Scholar Star in one set. Includes one ornament and one plush keychain with a numbered certificate.',
-    features: ['Dual-deity design', 'AI symbolism', 'Two-piece gift set', 'Numbered limited certificate'],
-  },
   4: {
     tag: 'Collector',
-    description: 'A collector-grade boxed set with all four CaiShen AI designs, a leather presentation case and a certificate of authenticity.',
-    features: ['Complete four-piece set', 'Leather presentation case', 'Numbered certificate', 'Premium gift packaging'],
+    description: 'A collector-grade boxed set with the complete CaiShen AI series, a leather presentation case and a certificate of authenticity.',
+    features: ['Complete series collector set', 'Leather presentation case', 'Numbered certificate', 'Premium gift packaging'],
   },
 };
 
