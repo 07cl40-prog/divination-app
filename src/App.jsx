@@ -470,9 +470,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'bai-gui-way-of-trade', cat: t('傳統財富故事'), title: t('白圭商道：「人棄我取」背後的智勇仁強'), date: '2026.12.04' },
               { slug: 'zigong-confucian-merchant', cat: t('傳統財富故事'), title: t('子貢儒商：富而好禮，才是長久的生意'), date: '2026.12.04' },
               { slug: 'dao-de-jing-wealth-wisdom', cat: t('傳統財富故事'), title: t('《道德經》的財富智慧：知足者富，儉故能廣'), date: '2026.12.03' },
-              { slug: 'shen-wansan-treasure-bowl', cat: t('傳統財富故事'), title: t('沈萬三與聚寶盆：聚得住的是盆，守得住的是人'), date: '2026.12.03' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

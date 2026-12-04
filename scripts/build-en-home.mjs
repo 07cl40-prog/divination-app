@@ -15,9 +15,9 @@ const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/product
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const journal = [
+  { slug: 'bai-gui-way-of-trade', date: '2026.12.04' },
   { slug: 'zigong-confucian-merchant', date: '2026.12.04' },
   { slug: 'dao-de-jing-wealth-wisdom', date: '2026.12.03' },
-  { slug: 'shen-wansan-treasure-bowl', date: '2026.12.03' },
 ];
 
 const style = `

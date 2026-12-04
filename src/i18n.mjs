@@ -75,6 +75,8 @@ export const ZH_TO_EN = {
     'Shen Wansan and the Treasure Bowl: The Bowl Holds the Gold, the Heart Holds the Wealth',
   '子貢儒商：富而好禮，才是長久的生意':
     'Zigong, the Confucian Merchant: When Wealth Learns Good Manners',
+  '白圭商道：「人棄我取」背後的智勇仁強':
+    'Bai Gui\'s Way of Trade: Wisdom, Courage, Benevolence, Resolve',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -234,6 +236,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'bai-gui-way-of-trade': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Bai Gui\'s Way of Trade: Wisdom, Courage, Benevolence, Resolve',
+  },
   'zigong-confucian-merchant': {
     cat: 'Traditional Wealth Stories',
     title: 'Zigong, the Confucian Merchant: When Wealth Learns Good Manners',
