@@ -77,6 +77,8 @@ export const ZH_TO_EN = {
     'Zigong, the Confucian Merchant: When Wealth Learns Good Manners',
   '白圭商道：「人棄我取」背後的智勇仁強':
     'Bai Gui\'s Way of Trade: Wisdom, Courage, Benevolence, Resolve',
+  '五路財神：東南西北中，五方來財都走一條正道':
+    'The Five-Direction God of Wealth: Why Every Road of Fortune Runs Straight',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -236,6 +238,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'five-road-god-of-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Five-Direction God of Wealth: Why Every Road of Fortune Runs Straight',
+  },
   'bai-gui-way-of-trade': {
     cat: 'Traditional Wealth Stories',
     title: 'Bai Gui\'s Way of Trade: Wisdom, Courage, Benevolence, Resolve',
