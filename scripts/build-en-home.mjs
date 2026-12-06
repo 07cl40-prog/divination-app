@@ -161,6 +161,8 @@ const reviews = reviewsData.map(r => {
 // Google merchant-listing 必要欄位：shippingDetails / hasMerchantReturnPolicy / description
 const SHIP_COUNTRIES = ['US', 'GB', 'CA', 'AU', 'HK', 'SG', 'NZ', 'DE', 'FR'];
 const priceValidUntil = `${new Date().getFullYear() + 1}-12-31`;
+// 报价生效日 = 构建当天，保证 validFrom <= 今天 < priceValidUntil
+const validFrom = new Date().toISOString().slice(0, 10);
 
 const shippingDetailsFor = (price) => ({
   '@type': 'OfferShippingDetails',
@@ -238,6 +240,7 @@ const jsonLd = {
             price: p.price,
             priceCurrency: 'USD',
             priceValidUntil,
+            validFrom,
             shippingDetails: shippingDetailsFor(p.price),
             hasMerchantReturnPolicy: merchantReturnPolicy,
           },
