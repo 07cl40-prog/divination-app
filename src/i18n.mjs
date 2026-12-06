@@ -110,7 +110,7 @@ export const ZH_TO_EN = {
     'Eastern aesthetics shaped by AI and Hong Kong heritage patterns — fortune made small enough to carry.',
   '把福氣帶到世界各地': 'Fortune, Carried Around the World',
   '毛絨掛件款': 'Plush Keychain',
-  '金運手办公盒': 'Fortune Box',
+  '金運手辦公盒': 'Fortune Box',
   '加入福氣圈': 'Join the Fortune Circle',
 
   // 商店 / 商品詳情

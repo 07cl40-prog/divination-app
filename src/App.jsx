@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback, useMemo, useRef, createContext
 import { ShoppingBag, Menu, X, ChevronRight, Star, Heart, Truck, ShieldCheck, RefreshCw, Globe, ArrowRight, CheckCircle, Mail, MapPin, Clock, Sparkles, Send, Minus, Plus, CreditCard, Loader, Award, Users, Globe2, BookOpen, Play } from 'lucide-react';
 import AdminPanel from './admin/AdminPanel';
 import { makeT, PRODUCT_EN, JOURNAL_EN } from './i18n.mjs';
+import reviewsData from './data/reviews.json';
 
 // ---------- 語言切換 ----------
 const LANG_KEY = 'caishen_lang';
@@ -106,12 +107,16 @@ const useProducts = () => {
   return { products, loading, refresh };
 };
 
-const REVIEWS = [
-  { name: 'Linda W.', location: 'Los Angeles, USA', text: 'Absolutely stunning! The AI-generated patterns are unlike anything I have seen. My office colleagues all asked where I got it.', rating: 5, product: '毛絨掛件款' },
-  { name: 'Michael C.', location: 'London, UK', text: 'Fast shipping to UK and the packaging was luxurious. The fortune box sits proudly on my desk. Highly recommend!', rating: 5, product: '金運手办公盒' },
-  { name: 'Sophie L.', location: 'Toronto, Canada', text: 'Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations.', rating: 5, product: '金運手办公盒' },
-  { name: 'James K.', location: 'Sydney, Australia', text: 'The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!', rating: 5, product: '毛絨掛件款' },
-];
+// 评价数据唯一来源：src/data/reviews.json（与 build-en-home.mjs 共用，
+// 保证页面可见内容与 aggregateRating / review 结构化数据永远一致）
+const REVIEWS = reviewsData;
+
+const MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatReviewDate(iso, lang) {
+  const [y, m, d] = String(iso || '').split('-');
+  if (!y || !m || !d) return iso || '';
+  return lang === 'en' ? `${MONTHS_EN[Number(m) - 1]} ${Number(d)}, ${y}` : `${y}.${m}.${d}`;
+}
 
 function StarRating({ rating }) {
   return (
@@ -150,7 +155,7 @@ function ProductCard({ product, onView, onQuickAdd }) {
         <h3 className="text-[#2B2020] font-bold text-sm mb-2 leading-snug">{p.name}</h3>
         <div className="flex items-center gap-2 mb-3">
           <StarRating rating={p.rating} />
-          <span className="text-[11px] text-[#6B5D52]">({p.reviews})</span>
+          <span className="text-[11px] text-[#6B5D52]">{p.rating} ({p.reviews})</span>
         </div>
         <div className="flex items-end gap-3 mb-4">
           <span className="text-xl font-black text-[#8C2C2C]">${p.price}</span>
@@ -678,17 +683,17 @@ function ReviewsSection() {
           {REVIEWS.slice(0, 4).map((r, i) => (
             <div key={i} className="bg-[#FDFBF7] border border-[#EAE3D8] rounded-3xl p-5 md:p-8 lg:p-10 hover:border-[#C9A961]/50 transition-all">
               <div className="flex gap-1 mb-4 md:mb-6">
-                {[...Array(5)].map((_, j) => (
-                  <Star key={j} size={14} className="fill-[#C9A961] text-[#C9A961]" />
+                {[1,2,3,4,5].map(j => (
+                  <Star key={j} size={14} className={j <= r.rating ? 'fill-[#C9A961] text-[#C9A961]' : 'text-[#EAE3D8]'} />
                 ))}
               </div>
               <p className="text-[#2B2020] text-base md:text-lg leading-7 md:leading-8 mb-6 md:mb-8">"{r.text}"</p>
-              <div className="flex items-center justify-between">
+              <div className="flex items-end justify-between gap-4">
                 <div>
                   <div className="text-[#2B2020] font-semibold">{r.name}</div>
-                  <div className="text-[#6B5D52] text-sm">{r.location}</div>
+                  <div className="text-[#6B5D52] text-sm">{r.location} · {formatReviewDate(r.date, lang)}</div>
                 </div>
-                <div className="text-[#A98B4F] text-xs tracking-wider uppercase">{t(r.product)}</div>
+                <div className="text-[#A98B4F] text-xs tracking-wider uppercase text-right">{t(r.productLabel)}</div>
               </div>
             </div>
           ))}

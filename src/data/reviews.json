@@ -1,0 +1,42 @@
+[
+  {
+    "id": "r-linda-w",
+    "name": "Linda W.",
+    "location": "Los Angeles, USA",
+    "date": "2026-08-14",
+    "rating": 5,
+    "productId": 1,
+    "productLabel": "毛絨掛件款",
+    "text": "Absolutely stunning! The AI-generated patterns are unlike anything I have seen. My office colleagues all asked where I got it."
+  },
+  {
+    "id": "r-michael-c",
+    "name": "Michael C.",
+    "location": "London, UK",
+    "date": "2026-09-22",
+    "rating": 5,
+    "productId": 4,
+    "productLabel": "金運手辦公盒",
+    "text": "Fast shipping to UK and the packaging was luxurious. The fortune box sits proudly on my desk. Highly recommend!"
+  },
+  {
+    "id": "r-sophie-l",
+    "name": "Sophie L.",
+    "location": "Toronto, Canada",
+    "date": "2026-10-30",
+    "rating": 5,
+    "productId": 4,
+    "productLabel": "金運手辦公盒",
+    "text": "Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations."
+  },
+  {
+    "id": "r-james-k",
+    "name": "James K.",
+    "location": "Sydney, Australia",
+    "date": "2026-11-18",
+    "rating": 5,
+    "productId": 1,
+    "productLabel": "毛絨掛件款",
+    "text": "The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!"
+  }
+]

@@ -12,6 +12,15 @@ const year = new Date().getFullYear();
 const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/products.json'), 'utf8'))
   .filter(p => p.active !== false);
 
+// 评价数据与 src/App.jsx 共用同一份 src/data/reviews.json
+const reviewsData = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/reviews.json'), 'utf8'));
+
+const MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const formatDateEn = (iso = '') => {
+  const [y, m, d] = String(iso).split('-');
+  return y && m && d ? `${MONTHS_EN[Number(m) - 1]} ${Number(d)}, ${y}` : iso;
+};
+
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const journal = [
@@ -99,6 +108,9 @@ nav a:hover{color:var(--red)}
 .feature b{display:block;font-size:15px}
 .feature span{font-size:13px;color:var(--muted)}
 .review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.product .rating{font-size:12px;color:var(--muted);margin:4px 0 10px}
+.product .rating .stars{font-size:12px;letter-spacing:0;display:inline}
+.product .rating .rc{color:#A99A8C}
 .stars{color:var(--gold);letter-spacing:2px;font-size:14px}
 .review p{font-size:14px;margin:12px 0 18px}
 .review b{font-size:13px}
@@ -125,6 +137,7 @@ const productCards = products.map(p => {
 <div class="body">
 <span class="tag">${esc(en.tag || p.badge || 'CaiShen AI')}</span>
 <h3>${esc(p.nameEn || p.name)}</h3>
+<div class="rating"><span class="stars">★</span> ${p.rating} <span class="rc">(${p.reviews} reviews)</span></div>
 <div class="price">$${p.price}<s>$${p.originalPrice}</s></div>
 </div></a>`;
 }).join('');
@@ -138,12 +151,12 @@ const journalCards = journal.map(a => {
 </a>`;
 }).join('');
 
-const reviews = [
-  ['Linda W.', 'Los Angeles, USA', 'Absolutely stunning! The AI-generated patterns are unlike anything I have seen. My office colleagues all asked where I got it.'],
-  ['Michael C.', 'London, UK', 'Fast shipping to the UK and the packaging was luxurious. The fortune box sits proudly on my desk. Highly recommend!'],
-  ['Sophie L.', 'Toronto, Canada', 'Bought as a Chinese New Year gift for my parents. They absolutely loved it. The quality exceeded expectations.'],
-  ['James K.', 'Sydney, Australia', 'The AI aesthetic is fascinating — traditional Chinese culture meets futuristic design. Will buy more!'],
-].map(([name, loc, text]) => `<div class="review"><div class="stars">★★★★★</div><p>${esc(text)}</p><b>${esc(name)}</b><small>${esc(loc)}</small></div>`).join('');
+const reviews = reviewsData.map(r => {
+  const p = products.find(x => x.id === r.productId);
+  const label = p ? (p.nameEn || p.name) : '';
+  const stars = '★'.repeat(Math.max(0, Math.min(5, Number(r.rating) || 0))) + '☆'.repeat(Math.max(0, 5 - (Number(r.rating) || 0)));
+  return `<div class="review"><div class="stars">${stars}</div><p>${esc(r.text)}</p><b>${esc(r.name)}</b><small>${esc(r.location)} · ${esc(formatDateEn(r.date))}</small><small>${esc(label)}</small></div>`;
+}).join('');
 
 // Google merchant-listing 必要欄位：shippingDetails / hasMerchantReturnPolicy / description
 const SHIP_COUNTRIES = ['US', 'GB', 'CA', 'AU', 'HK', 'SG', 'NZ', 'DE', 'FR'];
@@ -200,6 +213,23 @@ const jsonLd = {
           description: (PRODUCT_EN[p.id] || {}).description || p.description,
           image: `${SITE}${p.image}`,
           brand: { '@type': 'Brand', name: 'CaiDouDou' },
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: p.rating,
+            reviewCount: p.reviews,
+            bestRating: 5,
+            worstRating: 1,
+          },
+          review: reviewsData
+            .filter(r => r.productId === p.id)
+            .map(r => ({
+              '@type': 'Review',
+              author: { '@type': 'Person', name: r.name },
+              datePublished: r.date,
+              reviewBody: r.text,
+              reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: 5, worstRating: 1 },
+              itemReviewed: { '@type': 'Product', name: p.nameEn || p.name, image: `${SITE}${p.image}` },
+            })),
           offers: {
             '@type': 'Offer',
             url: `${SITE}/?lang=en#shop`,
