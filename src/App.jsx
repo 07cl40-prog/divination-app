@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'qiao-zhiyong-shanxi-merchant', cat: t('傳統財富故事'), title: t('喬致庸與晉商誠信：喬家大院裡，比銀子更值錢的「信」字'), date: '2026.12.06' },
               { slug: 'five-road-god-of-wealth', cat: t('傳統財富故事'), title: t('五路財神：東南西北中，五方來財都走一條正道'), date: '2026.12.05' },
               { slug: 'bai-gui-way-of-trade', cat: t('傳統財富故事'), title: t('白圭商道：「人棄我取」背後的智勇仁強'), date: '2026.12.04' },
-              { slug: 'zigong-confucian-merchant', cat: t('傳統財富故事'), title: t('子貢儒商：富而好禮，才是長久的生意'), date: '2026.12.04' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

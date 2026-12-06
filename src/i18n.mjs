@@ -79,6 +79,8 @@ export const ZH_TO_EN = {
     'Bai Gui\'s Way of Trade: Wisdom, Courage, Benevolence, Resolve',
   '五路財神：東南西北中，五方來財都走一條正道':
     'The Five-Direction God of Wealth: Why Every Road of Fortune Runs Straight',
+  '喬致庸與晉商誠信：喬家大院裡，比銀子更值錢的「信」字':
+    'Qiao Zhiyong and the Shanxi Merchants: Trust Worth More Than Silver',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -238,6 +240,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'qiao-zhiyong-shanxi-merchant': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Qiao Zhiyong and the Shanxi Merchants: Trust Worth More Than Silver',
+  },
   'five-road-god-of-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'The Five-Direction God of Wealth: Why Every Road of Fortune Runs Straight',
