@@ -81,6 +81,8 @@ export const ZH_TO_EN = {
     'The Five-Direction God of Wealth: Why Every Road of Fortune Runs Straight',
   '喬致庸與晉商誠信：喬家大院裡，比銀子更值錢的「信」字':
     'Qiao Zhiyong and the Shanxi Merchants: Trust Worth More Than Silver',
+  '《了凡四訓》改命：福報不是求來的，是修來的':
+    'Liao-Fan\'s Four Lessons: Fortune Is Earned, Not Prayed For',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -240,6 +242,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'liao-fan-changing-destiny': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Liao-Fan\'s Four Lessons: Fortune Is Earned, Not Prayed For',
+  },
   'qiao-zhiyong-shanxi-merchant': {
     cat: 'Traditional Wealth Stories',
     title: 'Qiao Zhiyong and the Shanxi Merchants: Trust Worth More Than Silver',
