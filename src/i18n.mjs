@@ -85,6 +85,8 @@ export const ZH_TO_EN = {
     'Liao-Fan\'s Four Lessons: Fortune Is Earned, Not Prayed For',
   '胡雪岩與「戒欺」：一塊朝內掛的匾，比金字招牌更值錢':
     'Hu Xueyan and the Plaque That Faced Inward: What “No Deception” Built',
+  '文財神比干：「沒有心」的人，為什麼最公正？':
+    'Bi Gan, the God of Impartial Wealth: Why the Man With No Heart Is the Fairest',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -244,6 +246,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'bi-gan-impartial-god-of-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Bi Gan, the God of Impartial Wealth: Why the Man With No Heart Is the Fairest',
+  },
   'hu-xueyan-jieqi-pharmacy': {
     cat: 'Traditional Wealth Stories',
     title: 'Hu Xueyan and the Plaque That Faced Inward: What “No Deception” Built',

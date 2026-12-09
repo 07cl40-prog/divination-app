@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'bi-gan-impartial-god-of-wealth', cat: t('傳統財富故事'), title: t('文財神比干：「沒有心」的人，為什麼最公正？'), date: '2026.12.09' },
               { slug: 'hu-xueyan-jieqi-pharmacy', cat: t('傳統財富故事'), title: t('胡雪岩與「戒欺」：一塊朝內掛的匾，比金字招牌更值錢'), date: '2026.12.08' },
               { slug: 'liao-fan-changing-destiny', cat: t('傳統財富故事'), title: t('《了凡四訓》改命：福報不是求來的，是修來的'), date: '2026.12.07' },
-              { slug: 'qiao-zhiyong-shanxi-merchant', cat: t('傳統財富故事'), title: t('喬致庸與晉商誠信：喬家大院裡，比銀子更值錢的「信」字'), date: '2026.12.06' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
