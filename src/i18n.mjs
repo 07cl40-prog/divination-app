@@ -87,6 +87,8 @@ export const ZH_TO_EN = {
     'Hu Xueyan and the Plaque That Faced Inward: What “No Deception” Built',
   '文財神比干：「沒有心」的人，為什麼最公正？':
     'Bi Gan, the God of Impartial Wealth: Why the Man With No Heart Is the Fairest',
+  '劉海蟾與金蟾：放下相印的人，成了吉祥畫裡的財富主角':
+    'Liu Haichan and the Golden Toad: The Man Who Let Go Became Folk Fortune\'s Cheerful Face',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -246,6 +248,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'liu-haichan-golden-toad': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Liu Haichan and the Golden Toad: The Man Who Let Go Became Folk Fortune\'s Cheerful Face',
+  },
   'bi-gan-impartial-god-of-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Bi Gan, the God of Impartial Wealth: Why the Man With No Heart Is the Fairest',
