@@ -89,6 +89,8 @@ export const ZH_TO_EN = {
     'Bi Gan, the God of Impartial Wealth: Why the Man With No Heart Is the Fairest',
   '劉海蟾與金蟾：放下相印的人，成了吉祥畫裡的財富主角':
     'Liu Haichan and the Golden Toad: The Man Who Let Go Became Folk Fortune\'s Cheerful Face',
+  '福德正神土地公：巷口最小的廟，守著「有土斯有財」':
+    'Fude Zhengshen, the Earth God: The Smallest Shrine and the Steadiest View of Wealth',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -248,6 +250,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'fude-zhengshen-earth-god': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Fude Zhengshen, the Earth God: The Smallest Shrine and the Steadiest View of Wealth',
+  },
   'liu-haichan-golden-toad': {
     cat: 'Traditional Wealth Stories',
     title: 'Liu Haichan and the Golden Toad: The Man Who Let Go Became Folk Fortune\'s Cheerful Face',
