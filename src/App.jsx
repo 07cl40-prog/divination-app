@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'zhuangzi-wealth-and-freedom', cat: t('傳統財富故事'), title: t('《莊子》的富足哲學：曳尾於塗中，比千金更貴的自由'), date: '2026.12.12' },
               { slug: 'fude-zhengshen-earth-god', cat: t('傳統財富故事'), title: t('福德正神土地公：巷口最小的廟，守著「有土斯有財」'), date: '2026.12.11' },
               { slug: 'liu-haichan-golden-toad', cat: t('傳統財富故事'), title: t('劉海蟾與金蟾：放下相印的人，成了吉祥畫裡的財富主角'), date: '2026.12.10' },
-              { slug: 'bi-gan-impartial-god-of-wealth', cat: t('傳統財富故事'), title: t('文財神比干：「沒有心」的人，為什麼最公正？'), date: '2026.12.09' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

@@ -91,6 +91,8 @@ export const ZH_TO_EN = {
     'Liu Haichan and the Golden Toad: The Man Who Let Go Became Folk Fortune\'s Cheerful Face',
   '福德正神土地公：巷口最小的廟，守著「有土斯有財」':
     'Fude Zhengshen, the Earth God: The Smallest Shrine and the Steadiest View of Wealth',
+  '《莊子》的富足哲學：曳尾於塗中，比千金更貴的自由':
+    'Zhuangzi on Real Riches: Freedom at the Mud Beats Gold on the Altar',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -250,6 +252,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'zhuangzi-wealth-and-freedom': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Zhuangzi on Real Riches: Freedom at the Mud Beats Gold on the Altar',
+  },
   'fude-zhengshen-earth-god': {
     cat: 'Traditional Wealth Stories',
     title: 'Fude Zhengshen, the Earth God: The Smallest Shrine and the Steadiest View of Wealth',
