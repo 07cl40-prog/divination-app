@@ -93,6 +93,8 @@ export const ZH_TO_EN = {
     'Fude Zhengshen, the Earth God: The Smallest Shrine and the Steadiest View of Wealth',
   '《莊子》的富足哲學：曳尾於塗中，比千金更貴的自由':
     'Zhuangzi on Real Riches: Freedom at the Mud Beats Gold on the Altar',
+  '《太上感應篇》：為什麼「善」是最穩的財路':
+    'The Taishang Ganying Pian: Why Goodness Is the Steadiest Path to Wealth',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -252,6 +254,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'taishang-ganying-pian-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Taishang Ganying Pian: Why Goodness Is the Steadiest Path to Wealth',
+  },
   'zhuangzi-wealth-and-freedom': {
     cat: 'Traditional Wealth Stories',
     title: 'Zhuangzi on Real Riches: Freedom at the Mud Beats Gold on the Altar',
