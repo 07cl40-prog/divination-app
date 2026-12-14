@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'wenchang-yinzhi-hidden-virtue', cat: t('傳統財富故事'), title: t('《文昌帝君陰騭文》：不張揚的善，才是最深的財富'), date: '2026.12.14' },
               { slug: 'taishang-ganying-pian-wealth', cat: t('傳統財富故事'), title: t('《太上感應篇》：為什麼「善」是最穩的財路'), date: '2026.12.13' },
               { slug: 'zhuangzi-wealth-and-freedom', cat: t('傳統財富故事'), title: t('《莊子》的富足哲學：曳尾於塗中，比千金更貴的自由'), date: '2026.12.12' },
-              { slug: 'fude-zhengshen-earth-god', cat: t('傳統財富故事'), title: t('福德正神土地公：巷口最小的廟，守著「有土斯有財」'), date: '2026.12.11' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

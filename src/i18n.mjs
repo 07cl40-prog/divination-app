@@ -95,6 +95,8 @@ export const ZH_TO_EN = {
     'Zhuangzi on Real Riches: Freedom at the Mud Beats Gold on the Altar',
   '《太上感應篇》：為什麼「善」是最穩的財路':
     'The Taishang Ganying Pian: Why Goodness Is the Steadiest Path to Wealth',
+  '《文昌帝君陰騭文》：不張揚的善，才是最深的財富':
+    'The Classic of Hidden Virtue: Why Quiet Good Deeds Are the Deepest Wealth',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -254,6 +256,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'wenchang-yinzhi-hidden-virtue': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Classic of Hidden Virtue: Why Quiet Good Deeds Are the Deepest Wealth',
+  },
   'taishang-ganying-pian-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'The Taishang Ganying Pian: Why Goodness Is the Steadiest Path to Wealth',
