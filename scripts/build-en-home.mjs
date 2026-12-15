@@ -24,9 +24,9 @@ const formatDateEn = (iso = '') => {
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const journal = [
+  { slug: 'shan-cai-giving-wealth', date: '2026.12.15' },
   { slug: 'wenchang-yinzhi-hidden-virtue', date: '2026.12.14' },
   { slug: 'taishang-ganying-pian-wealth', date: '2026.12.13' },
-  { slug: 'zhuangzi-wealth-and-freedom', date: '2026.12.12' },
 ];
 
 const style = `
