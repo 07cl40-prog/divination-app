@@ -97,6 +97,8 @@ export const ZH_TO_EN = {
     'The Taishang Ganying Pian: Why Goodness Is the Steadiest Path to Wealth',
   '《文昌帝君陰騭文》：不張揚的善，才是最深的財富':
     'The Classic of Hidden Virtue: Why Quiet Good Deeds Are the Deepest Wealth',
+  '灶神與家宅豐足：一縷煙火氣裡的財富觀':
+    'The Kitchen God and Household Abundance: Wealth Wisdom from the Hearth',
   '善財童子：「善財」不是善於聚財，是善於用財':
     'Sudhana the “Good-Wealth” Boy: Wealth Is for Using, Not Hoarding',
 
@@ -258,6 +260,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'zaoshen-kitchen-god-abundance': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Kitchen God and Household Abundance: Wealth Wisdom from the Hearth',
+  },
   'shan-cai-giving-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Sudhana the “Good-Wealth” Boy: Wealth Is for Using, Not Hoarding',

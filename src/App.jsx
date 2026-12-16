@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'zaoshen-kitchen-god-abundance', cat: t('傳統財富故事'), title: t('灶神與家宅豐足：一縷煙火氣裡的財富觀'), date: '2026.12.16' },
               { slug: 'shan-cai-giving-wealth', cat: t('傳統財富故事'), title: t('善財童子：「善財」不是善於聚財，是善於用財'), date: '2026.12.15' },
               { slug: 'wenchang-yinzhi-hidden-virtue', cat: t('傳統財富故事'), title: t('《文昌帝君陰騭文》：不張揚的善，才是最深的財富'), date: '2026.12.14' },
-              { slug: 'taishang-ganying-pian-wealth', cat: t('傳統財富故事'), title: t('《太上感應篇》：為什麼「善」是最穩的財路'), date: '2026.12.13' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
