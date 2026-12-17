@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'lingnan-new-year-wealth-symbols', cat: t('傳統財富故事'), title: t('嶺南年俗裡的財富意象：好意頭背後的勤與善'), date: '2026.12.17' },
               { slug: 'zaoshen-kitchen-god-abundance', cat: t('傳統財富故事'), title: t('灶神與家宅豐足：一縷煙火氣裡的財富觀'), date: '2026.12.16' },
               { slug: 'shan-cai-giving-wealth', cat: t('傳統財富故事'), title: t('善財童子：「善財」不是善於聚財，是善於用財'), date: '2026.12.15' },
-              { slug: 'wenchang-yinzhi-hidden-virtue', cat: t('傳統財富故事'), title: t('《文昌帝君陰騭文》：不張揚的善，才是最深的財富'), date: '2026.12.14' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

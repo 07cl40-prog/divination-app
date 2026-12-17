@@ -101,6 +101,8 @@ export const ZH_TO_EN = {
     'The Kitchen God and Household Abundance: Wealth Wisdom from the Hearth',
   '善財童子：「善財」不是善於聚財，是善於用財':
     'Sudhana the “Good-Wealth” Boy: Wealth Is for Using, Not Hoarding',
+  '嶺南年俗裡的財富意象：好意頭背後的勤與善':
+    'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -260,6 +262,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'lingnan-new-year-wealth-symbols': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
+  },
   'zaoshen-kitchen-god-abundance': {
     cat: 'Traditional Wealth Stories',
     title: 'The Kitchen God and Household Abundance: Wealth Wisdom from the Hearth',
