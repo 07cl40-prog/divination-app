@@ -103,6 +103,8 @@ export const ZH_TO_EN = {
     'Sudhana the “Good-Wealth” Boy: Wealth Is for Using, Not Hoarding',
   '嶺南年俗裡的財富意象：好意頭背後的勤與善':
     'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
+  '財神開光：點的是眼，開的是心':
+    'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -262,6 +264,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'caishen-kaiguang-cultural-reading': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
+  },
   'lingnan-new-year-wealth-symbols': {
     cat: 'Traditional Wealth Stories',
     title: 'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
