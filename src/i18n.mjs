@@ -105,6 +105,8 @@ export const ZH_TO_EN = {
     'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
   '財神開光：點的是眼，開的是心':
     'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
+  '和氣生財：月老的紅線，繫住的不只是姻緣':
+    'Harmony Brings Wealth: What the Matchmaker’s Red String Really Ties',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -264,6 +266,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'yue-lao-harmony-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Harmony Brings Wealth: What the Matchmaker’s Red String Really Ties',
+  },
   'caishen-kaiguang-cultural-reading': {
     cat: 'Traditional Wealth Stories',
     title: 'Consecrating the God of Wealth: What Exactly Gets “Opened”?',

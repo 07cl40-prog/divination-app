@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'yue-lao-harmony-wealth', cat: t('傳統財富故事'), title: t('和氣生財：月老的紅線，繫住的不只是姻緣'), date: '2026.12.20' },
               { slug: 'caishen-kaiguang-cultural-reading', cat: t('傳統財富故事'), title: t('財神開光：點的是眼，開的是心'), date: '2026.12.18' },
               { slug: 'lingnan-new-year-wealth-symbols', cat: t('傳統財富故事'), title: t('嶺南年俗裡的財富意象：好意頭背後的勤與善'), date: '2026.12.17' },
-              { slug: 'zaoshen-kitchen-god-abundance', cat: t('傳統財富故事'), title: t('灶神與家宅豐足：一縷煙火氣裡的財富觀'), date: '2026.12.16' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
