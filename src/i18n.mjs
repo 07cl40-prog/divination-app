@@ -107,6 +107,8 @@ export const ZH_TO_EN = {
     'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
   '和氣生財：月老的紅線，繫住的不只是姻緣':
     'Harmony Brings Wealth: What the Matchmaker’s Red String Really Ties',
+  '八仙過海，各顯神通：吉祥畫裡的財富智慧':
+    'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -266,6 +268,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'eight-immortals-auspiciousness': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',
+  },
   'yue-lao-harmony-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Harmony Brings Wealth: What the Matchmaker’s Red String Really Ties',
@@ -273,10 +279,6 @@ export const JOURNAL_EN = {
   'caishen-kaiguang-cultural-reading': {
     cat: 'Traditional Wealth Stories',
     title: 'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
-  },
-  'lingnan-new-year-wealth-symbols': {
-    cat: 'Traditional Wealth Stories',
-    title: 'Wealth Symbols of the Lingnan New Year: Good Omens Built on Industry and Kindness',
   },
   'zaoshen-kitchen-god-abundance': {
     cat: 'Traditional Wealth Stories',
