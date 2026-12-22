@@ -107,6 +107,8 @@ export const ZH_TO_EN = {
     'Consecrating the God of Wealth: What Exactly Gets “Opened”?',
   '和氣生財：月老的紅線，繫住的不只是姻緣':
     'Harmony Brings Wealth: What the Matchmaker’s Red String Really Ties',
+  '明堂：屋前那片敞亮，心裡那座殿堂':
+    'Ming Tang, the Bright Hall: The Open Space Outside and the Hall Within',
   '八仙過海，各顯神通：吉祥畫裡的財富智慧':
     'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',
 
@@ -268,6 +270,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'ming-tang-bright-hall': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Ming Tang, the Bright Hall: The Open Space Outside and the Hall Within',
+  },
   'eight-immortals-auspiciousness': {
     cat: 'Traditional Wealth Stories',
     title: 'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',

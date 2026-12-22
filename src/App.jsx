@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'ming-tang-bright-hall', cat: t('傳統財富故事'), title: t('明堂：屋前那片敞亮，心裡那座殿堂'), date: '2026.12.22' },
               { slug: 'eight-immortals-auspiciousness', cat: t('傳統財富故事'), title: t('八仙過海，各顯神通：吉祥畫裡的財富智慧'), date: '2026.12.21' },
               { slug: 'yue-lao-harmony-wealth', cat: t('傳統財富故事'), title: t('和氣生財：月老的紅線，繫住的不只是姻緣'), date: '2026.12.20' },
-              { slug: 'caishen-kaiguang-cultural-reading', cat: t('傳統財富故事'), title: t('財神開光：點的是眼，開的是心'), date: '2026.12.18' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
