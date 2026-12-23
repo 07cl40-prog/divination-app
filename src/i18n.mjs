@@ -111,6 +111,8 @@ export const ZH_TO_EN = {
     'Ming Tang, the Bright Hall: The Open Space Outside and the Hall Within',
   '八仙過海，各顯神通：吉祥畫裡的財富智慧':
     'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',
+  '迎財神習俗：年初五接的不只是財神，是一年的開局':
+    'Welcoming the God of Wealth: The New Year Ritual That Puts Your Mind Back to Work',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -270,6 +272,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'ying-caishen-welcome-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Welcoming the God of Wealth: The New Year Ritual That Puts Your Mind Back to Work',
+  },
   'ming-tang-bright-hall': {
     cat: 'Traditional Wealth Stories',
     title: 'Ming Tang, the Bright Hall: The Open Space Outside and the Hall Within',
