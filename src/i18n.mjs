@@ -113,6 +113,8 @@ export const ZH_TO_EN = {
     'The Eight Immortals Cross the Sea: Wealth Wisdom in Auspicious Icons',
   '迎財神習俗：年初五接的不只是財神，是一年的開局':
     'Welcoming the God of Wealth: The New Year Ritual That Puts Your Mind Back to Work',
+  '一言止殺：丘處機走了萬里路，守住財富最深的地基':
+    'One Word That Stopped the Killing: Qiu Chuji and the Deepest Foundation of Wealth',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -272,6 +274,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'qiu-chuji-peace-brings-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'One Word That Stopped the Killing: Qiu Chuji and the Deepest Foundation of Wealth',
+  },
   'ying-caishen-welcome-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Welcoming the God of Wealth: The New Year Ritual That Puts Your Mind Back to Work',
