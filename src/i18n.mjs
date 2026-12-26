@@ -117,6 +117,8 @@ export const ZH_TO_EN = {
     'One Word That Stopped the Killing: Qiu Chuji and the Deepest Foundation of Wealth',
   '求財走過三座廟：港澳廟宇裡的財富地圖':
     'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
+  '承負：你種的善，後人會替你收':
+    'Chengfu: The Harvest You Leave for Those Who Come After',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -276,6 +278,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'cheng-fu-moral-legacy': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Chengfu: The Harvest You Leave for Those Who Come After',
+  },
   'hk-macau-wealth-temples': {
     cat: 'Traditional Wealth Stories',
     title: 'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
