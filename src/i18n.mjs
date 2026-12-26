@@ -115,6 +115,8 @@ export const ZH_TO_EN = {
     'Welcoming the God of Wealth: The New Year Ritual That Puts Your Mind Back to Work',
   '一言止殺：丘處機走了萬里路，守住財富最深的地基':
     'One Word That Stopped the Killing: Qiu Chuji and the Deepest Foundation of Wealth',
+  '求財走過三座廟：港澳廟宇裡的財富地圖':
+    'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -274,6 +276,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'hk-macau-wealth-temples': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
+  },
   'qiu-chuji-peace-brings-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'One Word That Stopped the Killing: Qiu Chuji and the Deepest Foundation of Wealth',
