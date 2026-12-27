@@ -119,6 +119,8 @@ export const ZH_TO_EN = {
     'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
   '承負：你種的善，後人會替你收':
     'Chengfu: The Harvest You Leave for Those Who Come After',
+  '王重陽與馬鈺：散盡千金之後，才懂得什麼是富有':
+    'Wang Chongyang and Ma Yu: What Giving Away a Fortune Really Teaches',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -278,6 +280,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'wang-chongyang-ma-yu-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Wang Chongyang and Ma Yu: What Giving Away a Fortune Really Teaches',
+  },
   'cheng-fu-moral-legacy': {
     cat: 'Traditional Wealth Stories',
     title: 'Chengfu: The Harvest You Leave for Those Who Come After',

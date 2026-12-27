@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'wang-chongyang-ma-yu-wealth', cat: t('傳統財富故事'), title: t('王重陽與馬鈺：散盡千金之後，才懂得什麼是富有'), date: '2026.12.27' },
               { slug: 'cheng-fu-moral-legacy', cat: t('傳統財富故事'), title: t('承負：你種的善，後人會替你收'), date: '2026.12.26' },
               { slug: 'hk-macau-wealth-temples', cat: t('傳統財富故事'), title: t('求財走過三座廟：港澳廟宇裡的財富地圖'), date: '2026.12.26' },
-              { slug: 'qiu-chuji-peace-brings-wealth', cat: t('傳統財富故事'), title: t('一言止殺：丘處機走了萬里路，守住財富最深的地基'), date: '2026.12.24' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
