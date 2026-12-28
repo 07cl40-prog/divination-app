@@ -121,6 +121,8 @@ export const ZH_TO_EN = {
     'Chengfu: The Harvest You Leave for Those Who Come After',
   '王重陽與馬鈺：散盡千金之後，才懂得什麼是富有':
     'Wang Chongyang and Ma Yu: What Giving Away a Fortune Really Teaches',
+  '無為而治：宰相天天喝酒，天下卻越來越富':
+    'Wu Wei: The Prime Minister Who Drank All Day and a Treasury That Overflowed',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -280,6 +282,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'wu-wei-management': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Wu Wei: The Prime Minister Who Drank All Day and a Treasury That Overflowed',
+  },
   'wang-chongyang-ma-yu-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Wang Chongyang and Ma Yu: What Giving Away a Fortune Really Teaches',
@@ -287,10 +293,6 @@ export const JOURNAL_EN = {
   'cheng-fu-moral-legacy': {
     cat: 'Traditional Wealth Stories',
     title: 'Chengfu: The Harvest You Leave for Those Who Come After',
-  },
-  'hk-macau-wealth-temples': {
-    cat: 'Traditional Wealth Stories',
-    title: 'Seeking Fortune at Three Temples: A Wealth Map of Hong Kong and Macau',
   },
   'qiu-chuji-peace-brings-wealth': {
     cat: 'Traditional Wealth Stories',
