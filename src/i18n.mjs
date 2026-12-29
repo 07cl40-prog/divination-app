@@ -123,6 +123,8 @@ export const ZH_TO_EN = {
     'Wang Chongyang and Ma Yu: What Giving Away a Fortune Really Teaches',
   '無為而治：宰相天天喝酒，天下卻越來越富':
     'Wu Wei: The Prime Minister Who Drank All Day and a Treasury That Overflowed',
+  '儉故能廣：省出來的富足，比賺到的更耐用':
+    'Frugality Widens: The Wealth That Lasts Is the Wealth You Keep',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -282,6 +284,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'thrift-widens-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Frugality Widens: The Wealth That Lasts Is the Wealth You Keep',
+  },
   'wu-wei-management': {
     cat: 'Traditional Wealth Stories',
     title: 'Wu Wei: The Prime Minister Who Drank All Day and a Treasury That Overflowed',
