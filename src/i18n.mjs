@@ -125,6 +125,8 @@ export const ZH_TO_EN = {
     'Wu Wei: The Prime Minister Who Drank All Day and a Treasury That Overflowed',
   '儉故能廣：省出來的富足，比賺到的更耐用':
     'Frugality Widens: The Wealth That Lasts Is the Wealth You Keep',
+  '《論語》裡的富與貴：孔子不反對賺錢，他在意的是怎麼賺':
+    'Wealth and Honour in the Analects: Confucius Was Not Against Making Money',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -284,6 +286,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'analects-wealth-and-honour': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Wealth and Honour in the Analects: Confucius Was Not Against Making Money',
+  },
   'thrift-widens-wealth': {
     cat: 'Traditional Wealth Stories',
     title: 'Frugality Widens: The Wealth That Lasts Is the Wealth You Keep',
