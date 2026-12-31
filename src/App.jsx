@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'steelyard-stars-fu-lu-shou', cat: t('傳統財富故事'), title: t('桿秤上的福祿壽：十六顆星裡的誠信商道'), date: '2026.12.31' },
               { slug: 'analects-wealth-and-honour', cat: t('傳統財富故事'), title: t('《論語》裡的富與貴：孔子不反對賺錢，他在意的是怎麼賺'), date: '2026.12.30' },
               { slug: 'thrift-widens-wealth', cat: t('傳統財富故事'), title: t('儉故能廣：省出來的富足，比賺到的更耐用'), date: '2026.12.29' },
-              { slug: 'wu-wei-management', cat: t('傳統財富故事'), title: t('無為而治：宰相天天喝酒，天下卻越來越富'), date: '2026.12.28' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (

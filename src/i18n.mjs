@@ -127,6 +127,8 @@ export const ZH_TO_EN = {
     'Frugality Widens: The Wealth That Lasts Is the Wealth You Keep',
   '《論語》裡的富與貴：孔子不反對賺錢，他在意的是怎麼賺':
     'Wealth and Honour in the Analects: Confucius Was Not Against Making Money',
+  '桿秤上的福祿壽：十六顆星裡的誠信商道':
+    'Sixteen Stars on the Steelyard: Honesty in Every Ounce',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -286,6 +288,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'steelyard-stars-fu-lu-shou': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Sixteen Stars on the Steelyard: Honesty in Every Ounce',
+  },
   'analects-wealth-and-honour': {
     cat: 'Traditional Wealth Stories',
     title: 'Wealth and Honour in the Analects: Confucius Was Not Against Making Money',
