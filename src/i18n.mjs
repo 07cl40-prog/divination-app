@@ -129,6 +129,8 @@ export const ZH_TO_EN = {
     'Wealth and Honour in the Analects: Confucius Was Not Against Making Money',
   '桿秤上的福祿壽：十六顆星裡的誠信商道':
     'Sixteen Stars on the Steelyard: Honesty in Every Ounce',
+  '《易經》裡的財富哲學：厚德載物，豐而有節':
+    'Wealth Wisdom in the I Ching: Character to Carry It, Discipline to Keep It',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -288,6 +290,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'i-ching-wealth-wisdom': {
+    cat: 'Traditional Wealth Stories',
+    title: 'Wealth Wisdom in the I Ching: Character to Carry It, Discipline to Keep It',
+  },
   'steelyard-stars-fu-lu-shou': {
     cat: 'Traditional Wealth Stories',
     title: 'Sixteen Stars on the Steelyard: Honesty in Every Ounce',
