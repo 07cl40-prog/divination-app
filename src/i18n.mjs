@@ -131,6 +131,8 @@ export const ZH_TO_EN = {
     'Sixteen Stars on the Steelyard: Honesty in Every Ounce',
   '《易經》裡的財富哲學：厚德載物，豐而有節':
     'Wealth Wisdom in the I Ching: Character to Carry It, Discipline to Keep It',
+  '《大學》裡的生財大道：財恆足矣，是怎麼做到的':
+    'The Way of Growing Wealth in the Great Learning: How Abundance Stays Abundant',
 
   // 信任與認證
   'Trust & Authenticity · 正版與安全': 'Trust & Authenticity',
@@ -290,6 +292,10 @@ export const PRODUCT_EN = {
 
 // 首頁文化誌預覽文章的英文標題
 export const JOURNAL_EN = {
+  'da-xue-way-of-wealth': {
+    cat: 'Traditional Wealth Stories',
+    title: 'The Way of Growing Wealth in the Great Learning: How Abundance Stays Abundant',
+  },
   'i-ching-wealth-wisdom': {
     cat: 'Traditional Wealth Stories',
     title: 'Wealth Wisdom in the I Ching: Character to Carry It, Discipline to Keep It',

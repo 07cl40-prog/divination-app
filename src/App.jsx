@@ -475,9 +475,9 @@ function HeritageSection({ setCurrentPage }) {
           </div>
           <div className="grid sm:grid-cols-3 gap-4 md:gap-5">
             {[
+              { slug: 'da-xue-way-of-wealth', cat: t('傳統財富故事'), title: t('《大學》裡的生財大道：財恆足矣，是怎麼做到的'), date: '2027.01.02' },
               { slug: 'i-ching-wealth-wisdom', cat: t('傳統財富故事'), title: t('《易經》裡的財富哲學：厚德載物，豐而有節'), date: '2027.01.01' },
               { slug: 'steelyard-stars-fu-lu-shou', cat: t('傳統財富故事'), title: t('桿秤上的福祿壽：十六顆星裡的誠信商道'), date: '2026.12.31' },
-              { slug: 'analects-wealth-and-honour', cat: t('傳統財富故事'), title: t('《論語》裡的富與貴：孔子不反對賺錢，他在意的是怎麼賺'), date: '2026.12.30' },
             ].map(a => {
               const en = lang === 'en' ? (JOURNAL_EN[a.slug] || {}) : {};
               return (
